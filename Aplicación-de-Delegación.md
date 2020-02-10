@@ -1,4 +1,4 @@
-Welcome to the dlgaapp wiki!
+Bienvenido a la Wiki de la Aplicación de Delegación. Aquí podrás encontrar toda la documentación relevante de dicha aplicación.
 
 # 1. Introducción
 
