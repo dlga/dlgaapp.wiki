@@ -97,7 +97,7 @@ Bienvenido a la Wiki de la Aplicación de Delegación. Aquí podrás encontrar t
 - Como Delegado de Centro quiero disponer de la siguiente información sobre un Delegado de Grupo: 
     - Su DNI
     - Su Nombre
-    - Su Correo Elecctrónico
+    - Su Correo Electrónico
     - Su Número de Teléfono
     - El Grupo de Docencia al que corresponde
 
