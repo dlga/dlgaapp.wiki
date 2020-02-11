@@ -94,6 +94,13 @@ Bienvenido a la Wiki de la Aplicación de Delegación. Aquí podrás encontrar t
     - El Departamento al que pertenece
     - Las Asignaturas en las que imparte docencia
 
+- Como Delegado de Centro quiero disponer de la siguiente información sobre un Delegado de Grupo: 
+    - Su DNI
+    - Su Nombre
+    - Su Correo Elecctrónico
+    - Su Número de Teléfono
+    - El Grupo de Docencia al que corresponde
+
 ### 6.3.2. Requisitos de reglas de negocio del sistema
 
 ### 6.3.3. Requisitos de conducta del sistema
