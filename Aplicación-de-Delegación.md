@@ -3,6 +3,10 @@ Bienvenido a la Wiki de la Aplicación de Delegación. Aquí podrás encontrar t
 # 1. Introducción
 
 ## 1.1. Alcance del proyecto
+La Aplicación permite a los miembros de la Delegación de Alumnos una mayor accesibilidad a la información y una reducción del tiempo invertido en la realización de sus funciones. La aplicación contiene, en primer lugar, un sistema de inicio de sesión que permita al usuario mantener su trabajo controlado. Existen tres aspectos fundamentales: 
+- Primero, el apartado de gestión de la información, donde se pueda encontrar de forma fácil y sencilla la información relevante al profesorado, las asignaturas, los departamentos, los grupos de clase y demás aspectos relevantes. 
+- Después, existirá el apartado de documentos donde, mediante la inserción de datos clave y con texto plano, se generará la burocracia concreta cumpliendo el Manual de Identidad Corporativa correspondiente. 
+- Por último, el apartado de incidencias, donde se podrían observar las incidencias activas que lleva el usuario, la totalidad de las incidencias tramitadas, la totalidad de las incidencias actualmente en trámite, así como, registrar una nueva incidencia o editar una ya existente.
 
 ## 1.2. Participantes del proyecto
 
@@ -15,6 +19,12 @@ Bienvenido a la Wiki de la Aplicación de Delegación. Aquí podrás encontrar t
 # 2. Información sobre el dominio del problema
 
 ## 2.1. Introducción al dominio del problema
+La Delegación de Alumnos, a la que va destinada el proyecto, se dedica principalmente a la representación de los estudiantes de la Escuela Técnica Superior de Ingeniería Informática. Esta actividad consiste en:
+- La coordinación con los representantes de los grupos.
+- La representación ante los órganos de la Escuela.
+- La coordinación con las Asociaciones del Centro.
+- La gestión de las incidencias creadas de los estudiantes.
+Además, La Delegación invierte un elevado porcentaje de su tiempo en la gestión y organización interna de la Delegación
 
 ## 2.2. Glosario de términos del dominio del problema
 - **Delegación:** Entidad propietaria de la aplicación.
