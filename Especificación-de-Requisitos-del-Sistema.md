@@ -203,6 +203,10 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
 
 - **[RC - 007]** El sistema deberá generar, a petición del usuario, una lista con todos los Miembros de la Delegación de Alumnos de la Escuela Técnica Superior de Ingeniería Informática.
 
+- **[RC - 008]** El sistema deberá generar, a petición del usuario, la incidencia puesta por un estudiante.
+
+- **[RC - 009]** El sistema deberá generar, a petición del usuario, los certificados de Delegados de Grupo oportunos.
+
 ## 6.4. Requisitos no funcionales del sistema
 
 ### 6.4.1. Requisitos de fiabilidad del sistema
