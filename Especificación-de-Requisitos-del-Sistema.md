@@ -86,33 +86,33 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
 
 |    CU - 001   |  |
 |      ---      |  ---  |
-| Precondición  |  |
+|  Precondición  |  |
 |  Descripción  |  |
-| Postcondición |  |
+|  Postcondición  |  |
 
 |    CU - 002   |  |
 |      ---      |  ---  |
-| Precondición  |  |
+|  Precondición  |  |
 |  Descripción  |  |
-| Postcondición |  |
+|  Postcondición  |  |
 
 |    CU - 003   |  |
 |      ---      |  ---  |
-| Precondición  |  |
+|  Precondición  |  |
 |  Descripción  |  |
-| Postcondición |  |
+|  Postcondición  |  |
 
 |    CU - 004   |  |
 |      ---      |  ---  |
-| Precondición  |  |
+|  Precondición  |  |
 |  Descripción  |  |
-| Postcondición |  |
+|  Postcondición  |  |
 
 |    CU - 005   |  |
 |      ---      |  ---  |
-| Precondición  |  |
+|  Precondición  |  |
 |  Descripción  |  |
-| Postcondición |  |
+|  Postcondición  |  |
 
 ## 6.3. Requisitos funcionales del sistema
 
@@ -180,9 +180,28 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
     - Los Apoyos al Responsable
 
 ### 6.3.2. Requisitos de reglas de negocio del sistema
+- **[RN - 001]** El sistema deberá respetar la siguiente regla de negocio: Una Asignatura solo puede tener un coordinador por Titulación.
 
+- **[RN - 002]** El sistema deberá respetar la siguiente regla de negocio: Una Incidencia solo puede tener un Responsable.
+
+- **[RN - 003]** El sistema deberá respetar la siguiente regla de negocio: Una Incidencia no puede tener más de dos Apoyos.
+
+- **[RN - 004]** El sistema deberá respetar la siguiente regla de negocio: 
 
 ### 6.3.3. Requisitos de conducta del sistema
+- **[RC - 001]** El sistema deberá generar, a petición del usuario, un escrito oficial con el contenido suministrado que cumpla el Manual de Identidad Corporativo.
+
+- **[RC - 002]** El sistema deberá generar, a petición del usuario, un informe oficial con el contenido suministrado sobre una actividad determinada que cumpla el Manual de Identidad Corporativo.
+
+- **[RC - 003]** El sistema deberá generar, a petición del usuario, un Orden del Día con el contenido suministrado que cumpla el Manual de Identidad Corporativo.
+
+- **[RC - 004]** El sistema deberá generar, a petición del usuario, un Acta de reunión con el contenido suministrado que cumpla el Manual de Identidad Corporativo.
+
+- **[RC - 005]** El sistema deberá generar, a petición del usuario, un Acta de Acuerdos con el contenido suministrado que cumpla el Manual de Identidad Corporativo.
+
+- **[RC - 006]** El sistema deberá generar, a petición del usuario, una lista con todos los Delegados de Grupo de la Escuela Técnica Superior de Ingeniería Informática.
+
+- **[RC - 007]** El sistema deberá generar, a petición del usuario, una lista con todos los Miembros de la Delegación de Alumnos de la Escuela Técnica Superior de Ingeniería Informática.
 
 ## 6.4. Requisitos no funcionales del sistema
 
