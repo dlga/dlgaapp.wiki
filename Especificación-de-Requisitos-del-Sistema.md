@@ -89,6 +89,31 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
 | Precondición  |  |
 |  Descripción  |  |
 | Postcondición |  |
+
+|    CU - 002   |  |
+|      ---      |  ---  |
+| Precondición  |  |
+|  Descripción  |  |
+| Postcondición |  |
+
+|    CU - 003   |  |
+|      ---      |  ---  |
+| Precondición  |  |
+|  Descripción  |  |
+| Postcondición |  |
+
+|    CU - 004   |  |
+|      ---      |  ---  |
+| Precondición  |  |
+|  Descripción  |  |
+| Postcondición |  |
+
+|    CU - 005   |  |
+|      ---      |  ---  |
+| Precondición  |  |
+|  Descripción  |  |
+| Postcondición |  |
+
 ## 6.3. Requisitos funcionales del sistema
 
 ### 6.3.1. Requisitos de información del sistema
