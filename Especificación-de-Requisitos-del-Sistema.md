@@ -83,18 +83,21 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
 ### 6.2.2. Especificación de actores del sistema
 
 ### 6.2.3. Especificación de casos de uso del sistema
-
+|    CU - 001   |  |
+| Precondición  |  |
+|  Descripción  |  |
+| Postcondición |  |
 ## 6.3. Requisitos funcionales del sistema
 
 ### 6.3.1. Requisitos de información del sistema
-- Como Delegado de Centro quiero disponer de la siguiente información sobre un Alumno:
+- **[RI - 001]** Como Delegado de Centro quiero disponer de la siguiente información sobre un Alumno:
     - Su DNI
     - Su Nombre
     - Su Teléfono
     - Su Correo Electrónico
     - Su Grupo de Docencia
 
-- Como Delegado de Centro quiero disponer de la siguiente información sobre una Asignatura:
+- **[RI - 002]** Como Delegado de Centro quiero disponer de la siguiente información sobre una Asignatura:
     - Su Código Identificador
     - Su Nombre
     - El Curso al que corresponde
@@ -103,14 +106,14 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
     - Los Profesores que la imparten
     - El Departamento al que corresponde
 
-- Como Delegado de Centro quiero disponer de la siguiente información sobre un Delegado de Grupo: 
+- **[RI - 003]** Como Delegado de Centro quiero disponer de la siguiente información sobre un Delegado de Grupo: 
     - Su DNI
     - Su Nombre
     - Su Correo Electrónico
     - Su Número de Teléfono
     - El Grupo de Docencia al que corresponde
 
-- Como Delegado de Centro quiero disponer de la siguiente información sobre un Departamento:
+- **[RI - 004]** Como Delegado de Centro quiero disponer de la siguiente información sobre un Departamento:
     - Su Nombre
     - Su dirección de Página Web
     - Donde tiene Sede
@@ -119,19 +122,19 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
     - El Director del Departamento
     - El Secretario del Departamento
 
-- Como Delegado de Centro quiero disponer de la siguiente información sobre un Grupo:
+- **[RI - 005]** Como Delegado de Centro quiero disponer de la siguiente información sobre un Grupo:
     - La Titulación a la que corresponde
     - El Curso donde se encuentra
     - El Grupo al que hace referencia
 
-- Como Delegado de Centro quiero disponer de la siguiente información sobre un Miembro de la Delegación: 
+- **[RI - 006]** Como Delegado de Centro quiero disponer de la siguiente información sobre un Miembro de la Delegación: 
     - Su DNI
     - Su Nombre
     - El Cargo que posee en la Delegación del Centro
     - Los departamentos a los que pertenece
     - Las comisiones del Centro a las que pertenece
 
-- Como Delegado de Centro quiero disponer de la siguiente información sobre un Profesor: 
+- **[RI - 007]** Como Delegado de Centro quiero disponer de la siguiente información sobre un Profesor: 
     - Su Nombre
     - Su Correo Electrónico
     - Su Despacho
@@ -139,7 +142,7 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
     - El Departamento al que pertenece
     - Las Asignaturas en las que imparte docencia
 
-- Como Delegado de Centro quiero disponer de la siguiente información sobre una Incidencia:
+- **[RI - 008]** Como Delegado de Centro quiero disponer de la siguiente información sobre una Incidencia:
     - El Alumno que pone la Incidencia
     - Los Alumnos Sumados a la Incidencia
     - El Grupo de Docencia donde ocurre
@@ -150,6 +153,7 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
     - Los Apoyos al Responsable
 
 ### 6.3.2. Requisitos de reglas de negocio del sistema
+
 
 ### 6.3.3. Requisitos de conducta del sistema
 
