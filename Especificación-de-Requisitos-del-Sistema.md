@@ -87,6 +87,43 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
 ## 6.3. Requisitos funcionales del sistema
 
 ### 6.3.1. Requisitos de información del sistema
+- Como Delegado de Centro quiero disponer de la siguiente información sobre un Alumno:
+    - Su DNI
+    - Su Nombre
+    - Su Teléfono
+    - Su Correo Electrónico
+    - Su Grupo de Docencia
+
+- Como Delegado de Centro quiero disponer de la siguiente información sobre una Asignatura:
+    - Su Código Identificador
+    - Su Nombre
+    - El Curso al que corresponde
+    - La Titulación en la que se encuentra
+    - El Coordinador de la Asignatura
+    - Los Profesores que la imparten
+    - El Departamento al que corresponde
+
+- Como Delegado de Centro quiero disponer de la siguiente información sobre un Delegado de Grupo: 
+    - Su DNI
+    - Su Nombre
+    - Su Correo Electrónico
+    - Su Número de Teléfono
+    - El Grupo de Docencia al que corresponde
+
+- Como Delegado de Centro quiero disponer de la siguiente información sobre un Departamento:
+    - Su Nombre
+    - Su dirección de Página Web
+    - Donde tiene Sede
+    - El Despacho de la Secretaría del Departamento
+    - Su Teléfono
+    - El Director del Departamento
+    - El Secretario del Departamento
+
+- Como Delegado de Centro quiero disponer de la siguiente información sobre un Grupo:
+    - La Titulación a la que corresponde
+    - El Curso donde se encuentra
+    - El Grupo al que hace referencia
+
 - Como Delegado de Centro quiero disponer de la siguiente información sobre un Miembro de la Delegación: 
     - Su DNI
     - Su Nombre
@@ -102,12 +139,15 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
     - El Departamento al que pertenece
     - Las Asignaturas en las que imparte docencia
 
-- Como Delegado de Centro quiero disponer de la siguiente información sobre un Delegado de Grupo: 
-    - Su DNI
-    - Su Nombre
-    - Su Correo Electrónico
-    - Su Número de Teléfono
-    - El Grupo de Docencia al que corresponde
+- Como Delegado de Centro quiero disponer de la siguiente información sobre una Incidencia:
+    - El Alumno que pone la Incidencia
+    - Los Alumnos Sumados a la Incidencia
+    - El Grupo de Docencia donde ocurre
+    - La Asignatura donde ocurre
+    - El Profesor al que afecta
+    - La Descripción de los acontecimientos ocurridos
+    - El Responsable encargado de tramitarla
+    - Los Apoyos al Responsable
 
 ### 6.3.2. Requisitos de reglas de negocio del sistema
 
