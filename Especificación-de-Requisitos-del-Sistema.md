@@ -83,7 +83,9 @@ Además, La Delegación invierte un elevado porcentaje de su tiempo en la gesti�
 ### 6.2.2. Especificación de actores del sistema
 
 ### 6.2.3. Especificación de casos de uso del sistema
+
 |    CU - 001   |  |
+|      ---      |  ---  |
 | Precondición  |  |
 |  Descripción  |  |
 | Postcondición |  |
